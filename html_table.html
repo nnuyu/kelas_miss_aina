@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML TABLES</title>
+
+	<style>
+		table, tr,th, td
+        {
+        	border: 2px solid  black;
+        	border-collapse: collapse;
+        }
+        th, td
+        {
+            padding: 25px;
+
+        }
+        th:nth-child(even)
+        {
+
+        background-color: darkgreen;
+        color: yellow;
+        }
+        tr :nth-child(odd)
+        {
+        background-color: lightgreen;
+        }
+        td 
+        {
+        	text-align: center;
+        }
+
+        tr :hover
+        {
+          background-color: red;
+
+        }
+	</style>
+</head>
+<body>
+
+	<h1>Basic Table</h1>
+
+
+	<table style="width: 100%">
+		<caption>Table 1: Basic HTML Table</caption>
+    <tr>
+		<th style="width: 40%">NAME</th>	
+        <th style="width: 15%">STUDENT ID</th>	
+        <th style="width: 30%">PICTURES</th>
+        <th style="width: 15%">PHONE NUM</th>	
+    </tr>
+
+    <tr style="height: 150px">
+    	
+      <td>Nurul Syafiqah Abd Mutalib</td>
+      <td>2023295918</td>
+      <td> <img src ="image/apple.png" style="height: 100px;">  </td>
+      <td>0179148959</td>
+    </tr>
+    
+
+    <tr>
+    	
+      <td>Nurul Syafiqah Abd Mutalib</td>
+      <td>2023295918</td>
+      <td> <img src ="image/cat.jpg" style="height: 100px;">  </td>
+      <td>0179148959</td>
+    </tr>
+
+
+    <tr>
+    	
+      <td>Nurul Syafiqah Abd Mutalib</td>
+      <td>2023295918</td>
+      <td> <img src ="image/dog.jpg" style="height: 100px;">  </td>
+      <td>0179148959</td>
+    </tr>
+
+	</table>
+
+	<h1>colspan</h1>
+
+   <table style="width: 100%">
+
+   	<tr>
+   		<th>Name</th>
+   		<th>Age</th>
+   		<th colspan="3">Number</th>
+
+   	</tr>
+
+   	<tr>
+   		<td>Nurul Syafiqah</td>
+   		<td>20 years old</td>
+   		<td>001</td>
+   		<td>002</td>
+   		<td>003</td>
+   	</tr>
+
+
+  </table>
+
+
+
+    <h1>Rowspan</h1>
+
+    <table style="width: 70%">
+
+    	<tr>
+    	   
+    	   <th>Name</th>	
+    	   <td>Syafiqah</td>
+
+    	</tr>
+       
+
+       <tr>
+    	   
+    	   <th rowspan="2">Email</th>	
+    	   <td>nurul@gmail.com</td>
+
+    	</tr>
+
+       
+       <tr>
+    	   	
+    	   <td>nurul@gmail.com</td>
+
+    	</tr>
+
+    	<tr>
+    		<th>Alamat</th>
+    		<td rowspan="2">Kelantan</td>
+    	</tr>
+
+    	<tr>
+
+    		<th>Alamat Surat</th>
+    	
+    	</tr>
+
+    </table>
+
+   	  
+
+
+   </table>
+</body>
+</html>

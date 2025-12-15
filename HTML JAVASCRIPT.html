@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML JAVASCRIPTS</title>
+</head>
+<body>
+
+	<iframe src="https://free.timeanddate.com/clock/ia6uv33w/n122/szw110/szh110/hoc009/hbw0/hfc9ff/cf100/hnc0f9/hwc000/fan2/fas16/fac555/fdi60/mqcf0f/mqs4/mql2/mqw4/mqd78/mhcf90/mhs4/mhl3/mhw4/mhd78/mmv0/hhc990/hhs2/hmc990/hms2/hscf09" frameborder="0" width="110" height="110"></iframe>
+
+
+	<h1>Javascripts change content</h1>
+    <p id="content1">I am using javascripts to change this content</p>
+
+
+   <button type="button" onclick='document.getElementById("content1").innerHTML="This is my second sentences. I use Javascripts to changes it."'>Click me</button>
+
+
+ <h1>Javascripts changes the style</h1>
+
+ <p id="stail">I am using Javascripts to changes the style of this content</p>
+
+ <script>
+ 	function myStyle()
+ 	{
+     
+       document.getElementById("stail").style.fontSize="45px";
+       document.getElementById("stail").style.color="green";
+       document.getElementById("stail").style.fontFamily="Lucida";
+       document.getElementById("stail").style.backgroundColor="pink";
+ 	}
+
+
+
+ </script>
+
+ <button type="button" onclick="myStyle()">Click me</button>
+
+ <h2>Javascrpits do Image Manipulation</h2>
+ <script>
+ 	function mygambar(a)
+ 	{
+      var pict; 
+      if (a==1)
+      {
+      	pict="image/apple.png"
+      }
+
+      else
+      {
+
+      	pict="image/hamster.jpg"
+      }
+      document.getElementById('gambar'). src=pict;
+
+ 	}
+ </script>
+ <img src="image/apple.png" width="200" height="200" id="gambar">
+
+
+ <p>
+ 	<button type="button" onclick="mygambar(1)">Gambar A</button>
+
+   <button type="button" onclick="mygambar(4)">Gambar B</button>
+
+   </button>
+
+ </p>
+
+ <h1>Alert Box</h1>
+
+ <script>
+ 	{
+     
+     alert("hi love you :)")
+
+ 	}
+ </script>
+
+<iframe src="https://free.timeanddate.com/clock/ia6uv8zp/n122/fn6/fs16/fc9ff/tc000/ftb/bas2/bat1/bacfff/pa8/tt0/tw1/th1/ta1/tb4" frameborder="0" width="216" height="58"></iframe>
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3969.6947729231606!2d102.27349880000001!3d5.756997600000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31b68fe6f50d123f%3A0xaeb67217536d6442!2sUiTM%20Machang!5e0!3m2!1sen!2smy!4v1765179687529!5m2!1sen!2smy" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+
+</body>
+</html>
